@@ -25,7 +25,7 @@ Edit `.env` before the last command:
     cd frontend
     npm install
     cp .env.example .env
-    npm run dev
+    npm run dev .
 
 Open http://localhost:5173. Never commit `.env` files.
 
