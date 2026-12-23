@@ -27,7 +27,7 @@ Edit `.env` before the last command:
     cp .env.example .env
     npm run dev .
 
-Open http://localhost:5173. Never commit `.env` files.
+Open http://localhost:5173.
 
 Dependencies: express, mongoose, bcrypt, jsonwebtoken, cors, dotenv (backend); react, react-dom, react-router-dom, axios, vite, @vitejs/plugin-react (frontend).
 
