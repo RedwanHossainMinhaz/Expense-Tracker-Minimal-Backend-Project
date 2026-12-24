@@ -1,6 +1,5 @@
 import jwt from 'jsonwebtoken';
 
-// Checks the "Authorization: Bearer <token>" header and sets req.userId
 export default function protect(req, res, next) {
   const token = req.headers.authorization?.split(' ')[1];
   try {
